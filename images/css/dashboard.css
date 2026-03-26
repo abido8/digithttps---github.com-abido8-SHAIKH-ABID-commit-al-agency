@@ -1,0 +1,136 @@
+/* BODY */
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:white;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:#020617;
+}
+
+.navbar ul{
+display:flex;
+list-style:none;
+gap:20px;
+align-items:center;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+
+.navbar a:hover{
+color:#3b82f6;
+}
+
+
+/* WELCOME SECTION */
+
+.welcome{
+text-align:center;
+padding:80px 20px;
+animation:fadeUp 1s ease;
+}
+
+.welcome h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+
+/* STATS */
+
+.dashboard-stats{
+display:flex;
+justify-content:center;
+gap:40px;
+padding:40px;
+flex-wrap:wrap;
+}
+
+.stat-card{
+background:#1e293b;
+padding:30px;
+border-radius:10px;
+width:200px;
+text-align:center;
+transition:0.3s;
+}
+
+.stat-card:hover{
+transform:translateY(-10px);
+background:#334155;
+}
+
+.stat-card h2{
+font-size:36px;
+color:#3b82f6;
+}
+
+
+/* QUICK ACTIONS */
+
+.actions{
+text-align:center;
+padding:60px;
+}
+
+.action-buttons{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:30px;
+flex-wrap:wrap;
+}
+
+.action-btn{
+background:#3b82f6;
+padding:14px 28px;
+border-radius:8px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:0.3s;
+}
+
+.action-btn:hover{
+background:#2563eb;
+transform:scale(1.05);
+}
+
+
+/* ANIMATION */
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+#userName span {
+  font-weight: bold;
+  color: #3b82f6; /* bright color */
+  display: inline-block; /* ensure it shows */
+  min-width: 80px; /* give some space */
+  padding: 0 10px;
+}

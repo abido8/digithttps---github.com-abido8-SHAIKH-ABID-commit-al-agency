@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<h2>Digital Agency</h2>
+
+<ul>
+
+<li><a href="dashboard.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="portfolio.html">Portfolio</a></li>
+<li><a href="pricing.html" class="active">Price</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+<li id="userName"><span></span></li>
+
+<li><a href="#" id="logoutBtn">Logout</a></li>
+
+</ul>
+
+</nav>
+
+
+<!-- WELCOME SECTION -->
+
+<section class="welcome">
+
+<h1 id="welcomeText">Welcome</h1>
+
+<p>Your digital marketing dashboard</p>
+
+</section>
+
+
+<!-- STATS -->
+
+<section class="dashboard-stats">
+
+<div class="stat-card">
+
+<h2 class="counter" data-target="120">0</h2>
+<p>Projects</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2 class="counter" data-target="80">0</h2>
+<p>Clients</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2 class="counter" data-target="15">0</h2>
+<p>Experts</p>
+
+</div>
+
+</section>
+
+
+<!-- QUICK ACTIONS -->
+
+<section class="actions">
+
+<h2>Quick Actions</h2>
+
+<div class="action-buttons">
+
+<a href="services.html" class="action-btn">View Services</a>
+
+<a href="contact.html" class="action-btn">Contact Agency</a>
+
+<a href="pricing.html" class="action-btn">Pricing</a>
+
+</div>
+
+</section>
+
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-col">
+<h3>Digital Agency</h3>
+<p>Helping businesses grow with digital marketing solutions.</p>
+</div>
+
+<div class="footer-col">
+<h4>Quick Links</h4>
+<ul>
+<li><a href="services.html">Services</a></li>
+<li><a href="portfolio.html">Portfolio</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+
+<div class="footer-col">
+<h4>Contact</h4>
+<p>Email: shaikhabid6377@email.com</p>
+<p>Phone: +91 9876543210</p>
+</div>
+
+</div>
+
+<p class="copyright">
+© 2026 Digital Agency. All rights reserved.
+</p>
+
+</footer>
+
+
+<script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+
+
+<script src="js/firebase.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

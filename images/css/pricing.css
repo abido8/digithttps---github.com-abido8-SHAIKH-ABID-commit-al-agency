@@ -1,0 +1,108 @@
+/* GENERAL STYLING */
+body {
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg,#0f172a,#1e293b);
+  color:white;
+}
+
+/* NAVBAR */
+.navbar {
+  display:flex;
+  justify-content: space-between;
+  align-items:center;
+  padding:20px 60px;
+  background:#020617;
+}
+.navbar ul {
+  display:flex;
+  list-style:none;
+  gap:20px;
+  align-items:center;
+}
+.navbar a {
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+.navbar a:hover, .navbar a.active {color:#3b82f6;}
+
+/* PAGE HEADER */
+.page-header {
+  text-align:center;
+  padding:60px 20px;
+}
+.page-header h1 {
+  font-size:42px;
+  margin-bottom:10px;
+}
+
+/* PRICING SECTION */
+.pricing-section {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:30px;
+  padding:40px 20px;
+}
+
+.pricing-card {
+  background:#1e293b;
+  padding:30px;
+  border-radius:15px;
+  width:280px;
+  text-align:center;
+  transition:0.3s;
+  border: none; /* Remove default highlight */
+}
+
+.pricing-card:hover {
+  transform: translateY(-10px);
+  background: #334155;
+  border: 2px solid #3b82f6; /* Highlight only on hover */
+}
+
+/* PRICING CONTENT */
+.pricing-card h2 {
+  font-size:28px;
+  margin-bottom:10px;
+}
+
+.pricing-card .price {
+  font-size:32px;
+  color:#3b82f6;
+  margin-bottom:15px;
+}
+
+.pricing-card ul {
+  list-style:none;
+  padding:0;
+  margin-bottom:20px;
+}
+
+.pricing-card ul li {
+  margin:10px 0;
+}
+
+/* BUTTON */
+.pricing-card .btn {
+  display:inline-block;
+  text-decoration:none;
+  background:#3b82f6;
+  color:white;
+  padding:10px 20px;
+  border-radius:8px;
+  transition:0.3s;
+}
+
+.pricing-card .btn:hover {
+  background:#2563eb;
+  transform:scale(1.05);
+}
+
+/* NAVBAR USERNAME */
+#userName span {
+  font-weight:bold;
+  color:#007bff;
+  padding:0 10px;
+}

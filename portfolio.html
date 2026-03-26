@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Digital Agency</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/portfolio.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h2>Digital Agency</h2>
+  <ul>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="portfolio.html" class="active">Portfolio</a></li>
+    <li><a href="pricing.html" class="active">Price</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li id="userName"><span></span></li>
+    <li><a href="#" id="logoutBtn">Logout</a></li>
+  </ul>
+</nav>
+
+<!-- PAGE HEADER -->
+<section class="page-header">
+  <h1>Our Work</h1>
+  <p>See some of our successful campaigns and projects</p>
+</section>
+
+<!-- FILTER BUTTONS -->
+<section class="portfolio-filters">
+  <button class="filter-btn" data-category="all">All</button>
+  <button class="filter-btn" data-category="seo">SEO</button>
+  <button class="filter-btn" data-category="social">Social Media</button>
+  <button class="filter-btn" data-category="web">Web Design</button>
+</section>
+
+<section class="portfolio-items">
+  <div class="portfolio-item" data-category="seo">
+    <img src="images/client_1.jpg" alt="Project 1">
+    <h3>SEO Campaign - Client A</h3>
+  </div>
+  <div class="portfolio-item" data-category="social">
+    <img src="images/client_2.png" alt="Project 2">
+    <h3>Social Media - Client B</h3>
+  </div>
+  <div class="portfolio-item" data-category="web">
+    <img src="images/client_3.png" alt="Project 3">
+    <h3>Website Design - Client C</h3>
+  </div>
+  <div class="portfolio-item" data-category="seo">
+    <img src="images/client_4.png" alt="Project 4">
+    <h3>SEO Optimization - Client D</h3>
+  </div>
+</section>
+
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-col">
+<h3>Digital Agency</h3>
+<p>Helping businesses grow with digital marketing solutions.</p>
+</div>
+
+<div class="footer-col">
+<h4>Quick Links</h4>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="portfolio.html">Portfolio</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+
+<div class="footer-col">
+<h4>Contact</h4>
+<p>Email: shaikhabid6377@email.com</p>
+<p>Phone: +91 9876543210</p>
+</div>
+
+</div>
+
+<p class="copyright">
+© 2026 Digital Agency. All rights reserved.
+</p>
+
+</footer>
+
+<script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+
+
+<script src="js/firebase.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/portfolio.js"></script>
+</body>
+</html>
